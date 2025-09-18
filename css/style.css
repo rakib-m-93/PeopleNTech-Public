@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  padding: 1rem;
+  transition: 0.4s ease;
+}
+
+.navbar.scrolled {
+  background: #111 !important;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar .navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f85a3e;
+}
+
+#header {
+  position: relative;
+  height: 100vh;
+  background: url('/assets/img/bg-masthead.jpg') center/cover no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom right, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
+#header .content {
+  position: relative;
+  z-index: 2;
+}
+
+#header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+#header p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.btn-custom {
+  background: #f85a3e;
+  border: none;
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 30px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: #f07250;
+  color: #fff;
+}
+
+.btn-custom2 {
+  background-color: #f0e8e8;
+  border: none;
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: 0.3s;
+  color: #000;
+}
+
+.btn-custom2:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.btn-custom3 {
+  border-radius: 30px;
+  padding: 12px, 40px;
+  font-weight: 600;
+}
+
+.btn-custom3:hover {
+  background-color: #ebe2df;
+  color: #000;
+}
+
+section {
+  padding: 4rem 0;
+}
+
+section.bg-light {
+  background-color: #f9f9f9;
+}
+
+#about {
+  background-color: #f4623a;
+}
+
+/* Portfolio section*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.container-fluid {
+  max-width: 1920px;
+}
+
+.portfolio-box {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.portfolio-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.portfolio-box-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  background: rgba(244, 98, 58, 0.9);
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.portfolio-box:hover .portfolio-box-caption {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.project-category {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.project-name {
+  font-size: 1.2rem;
+}
+/* contact section */
+#contact .btn-primary {
+  background-color: rgba(218, 59, 15, 0.9);
+  border-color: rgba(244, 98, 58, 0.9);
+  color: white;
+}
+
+#contact .btn-primary:hover {
+  background-color: rgba(244, 98, 58, 0.9);
+  border-color: rgba(230, 84, 43, 0.9);
+  color: white;
+}
+
+#contact input:hover,
+#contact textarea:hover {
+  border-color: rgba(244, 98, 58, 0.9);
+  box-shadow: 0 0 5px rgba(244, 98, 58, 0.9);
+}
+
+
+
+footer {
+  padding: 2rem 0;
+  background-color: #222;
+  color: #aaa;
+  text-align: center;
+}
